@@ -1,0 +1,46 @@
+🖥️ Monitor de Processos e Desempenho do Sistema
+
+Aplicativo executável desenvolvido para monitorar processos em execução, identificar comportamentos que podem causar alto consumo de recursos e permitir o encerramento de processos que estejam comprometendo o desempenho ou a estabilidade do sistema.
+
+📌 Sobre o projeto
+
+O Monitor de Processos e Desempenho do Sistema é uma aplicação desenvolvida para auxiliar na identificação de processos que apresentam comportamento anormal ou consumo excessivo de recursos computacionais.
+
+A ferramenta permite acompanhar processos em execução e identificar situações como:
+
+* Alto consumo de CPU;
+* Alto consumo de memória RAM;
+* Processos travados ou sem resposta;
+* Processos que podem causar lentidão no sistema;
+* Aplicações que permanecem executando em segundo plano;
+* Processos que comprometem o desempenho geral do computador.
+
+Quando necessário, o usuário pode selecionar um processo e solicitar seu encerramento.
+
+🎯 Objetivos
+
+* Monitorar processos ativos no sistema operacional;
+* Identificar processos que apresentam alto consumo de recursos;
+* Facilitar a análise de problemas de desempenho;
+* Permitir o encerramento controlado de processos;
+* Auxiliar na resolução de travamentos e lentidão;
+* Criar uma ferramenta prática para diagnóstico do sistema.
+
+⚙️ Funcionalidades
+
+* 🔍 Listagem de processos em execução;
+* 📊 Monitoramento de utilização de CPU;
+* 💾 Monitoramento do consumo de memória;
+* 🚨 Identificação de processos com alto consumo;
+* ⛔ Encerramento de processos selecionados;
+* 🔄 Atualização das informações em tempo real;
+* 🖥️ Interface gráfica para facilitar a utilização;
+* ⚡ Aplicativo executável para utilização direta no Windows.
+
+🛠️ Tecnologias utilizadas
+
+* Python
+* Process Management
+* Monitoramento de recursos do sistema
+* Interface gráfica
+* Windows API / recursos nativos do sistema
